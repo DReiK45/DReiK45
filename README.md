@@ -1,16 +1,25 @@
-## Hi there 👋
+# Привет! Я DReiK45
 
-<!--
-**DReiK45/DReiK45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python-разработчик. Люблю автоматизировать рутину, писать чистые скрипты и держать код под тестами.
 
-Here are some ideas to get you started:
+## Что умею
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python: `asyncio`, `dataclasses`, `typing`
+- Тестирование: `pytest`, фикстуры, параметризация
+- CI/CD: GitHub Actions, базовые пайплайны
+- Работа с данными: `json`, парсинг, агрегация метрик
+
+## Текущий фокус
+
+Аналитика игровых логов: парсинг JSON, расчёт метрик (KDA, длительность сессий), валидация данных.
+
+## Проекты
+
+- **[gamestats](https://github.com/DReiK45/gamestats)** — CLI-анализатор логов игровых сессий.  
+  Считывает JSON-логи, считает топ игроков по убийствам, среднюю длительность сессий и метрики матчей.  
+  ✅ Покрыто тестами (`pytest`)  
+  ✅ Автотесты на каждый пуш (GitHub Actions)
+
+---
+
+📬 Связаться: GitHub Issues / Pull Requests всегда открыты.
